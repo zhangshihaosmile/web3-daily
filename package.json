@@ -1,0 +1,14 @@
+{
+  "name": "web3-daily-free",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "每天 08:07 抓 Web3 安全新闻 → 免费 LLM 生成审计简报 → 邮件推送。跑在 GitHub Actions 上，不需要服务器。",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "dry": "node src/index.mjs --dry"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

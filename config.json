@@ -1,0 +1,20 @@
+{
+  "windowHours": 30,
+  "maxItems": 40,
+  "queries": [
+    "web3 hack when:1d",
+    "defi exploit when:1d",
+    "crypto bridge exploit when:1d",
+    "smart contract exploit lost funds when:2d",
+    "defi protocol drained when:1d",
+    "oracle manipulation defi when:2d",
+    "crypto exchange hack when:1d",
+    "Aave OR Compound OR Morpho governance when:2d",
+    "chainlink CCIP OR CRE update when:3d",
+    "solidity vulnerability audit when:2d"
+  ],
+  "smtp": {
+    "host": "smtp.qq.com",
+    "port": 465
+  }
+}

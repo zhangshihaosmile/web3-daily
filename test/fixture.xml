@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>web3 hack - Google News</title>
+    <item>
+      <title>MFTFinance drained for $2.6M on BNB Chain via subscription routine - The Block</title>
+      <link>https://example.com/mftfinance</link>
+      <pubDate>Mon, 08 Dec 2026 02:10:00 GMT</pubDate>
+      <description><![CDATA[Attackers flash-loaned 43.9k WBNB and 1.48M USDT to trigger the protocol's own subscription flow, pulling 686M MST out of the PancakeSwap pool.]]></description>
+      <source url="https://example.com">The Block</source>
+    </item>
+    <item>
+      <title>IOTA EVM paused after $300k USDT bridge incident - Rekt</title>
+      <link>https://example.com/iota</link>
+      <pubDate>Sun, 07 Dec 2026 18:40:00 GMT</pubDate>
+      <description>Bridge messages out of IOTA were halted together with the EVM.</description>
+      <source url="https://example.com">Rekt</source>
+    </item>
+    <item>
+      <title>Aave ships LlamaGuard dynamic caps on Arbitrum - governance forum</title>
+      <link>https://example.com/aave-caps</link>
+      <pubDate>Sun, 07 Dec 2026 09:05:00 GMT</pubDate>
+      <description>Static borrow caps replaced by rate-limited dynamic caps across six assets, data from Chainlink CRE.</description>
+      <source url="https://example.com">Aave</source>
+    </item>
+    <item>
+      <title>MFTFinance drained for $2.6M on BNB Chain via subscription routine - The Block</title>
+      <link>https://example.com/dup</link>
+      <pubDate>Mon, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Duplicate of the first story, different link — must be de-duped.</description>
+      <source url="https://example.com">The Block</source>
+    </item>
+    <item>
+      <title>This one is 10 days old and must be filtered out</title>
+      <link>https://example.com/old</link>
+      <pubDate>Fri, 28 Nov 2026 01:00:00 GMT</pubDate>
+      <description>Stale item.</description>
+    </item>
+  </channel>
+</rss>
