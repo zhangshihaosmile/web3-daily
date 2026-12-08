@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 稍后要把稿子推回仓库，浅克隆会导致 push 被拒
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
