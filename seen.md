@@ -29,3 +29,6 @@
 2026-12-17 | Initia：MoveVM 漏洞导致网络暂停并损失 3.5 万美元 |
 2026-12-17 | STON.fi：跨 967 个池子的漏洞修复后恢复 Swap |
 2026-12-17 | Curve：提议引入 Chainlink 与 LayerZero 联合验证区块预言机 |
+2026-12-18 | Auric Network：安全漏洞导致 2620 万美元 AUSC 遭盗取 |
+2026-12-18 | Drift Protocol：V1 程序遭受漏洞利用并被盗 54,000 USDC |
+2026-12-18 | Initia：链因发生 350 万美元黑客攻击而暂停 |
